@@ -1,0 +1,1 @@
+{"activities_data":[{"performed_at":"06-12-2026 21:15:35 +0000","ticket_id":999,"performer_type":"system","activity":{"automation":{"type":3,"rule":"Automatically close resolved tickets after 48 hours"},"status":"Closed"}}],"metadata":{"start_at":"06-12-2026 06:00:00 +0000","end_at":"07-12-2026 05:59:59 +0000","activities_count":1}}
